@@ -19,51 +19,51 @@ Error: Other,24,1.1,1,0.4
 Misuse: Unknown,23,1.1,0,0.0
 Social: Bribery,15,0.7,0,0.0
 Physical: Bypassed controls,12,0.6,0,0.0
+Error: Unknown,10,0.5,0,0.0
 Misuse: Email misuse,10,0.5,0,0.0
 Physical: Assault,10,0.5,0,0.0
-Error: Unknown,10,0.5,0,0.0
 Misuse: Unapproved hardware,8,0.4,2,0.8
 Error: Gaffe,7,0.3,0,0.0
+Malware: Capture stored data,7,0.3,0,0.0
 Misuse: Unapproved workaround,7,0.3,0,0.0
 Physical: Snooping,7,0.3,0,0.0
-Malware: Capture stored data,7,0.3,0,0.0
 Social: Pretexting,7,0.3,3,1.2
 Error: Programming error,6,0.3,0,0.0
-Social: Unknown,6,0.3,0,0.0
 Hacking: Exploit vuln,6,0.3,5,2.0
+Social: Unknown,6,0.3,0,0.0
 Malware: Backdoor,5,0.2,0,0.0
 Malware: Backdoor or C2,5,0.2,0,0.0
 Social: Forgery,5,0.2,0,0.0
 Error: Malfunction,4,0.2,0,0.0
 Hacking: Brute force,4,0.2,0,0.0
-Misuse: Net misuse,4,0.2,0,0.0
 Malware: Spyware/Keylogger,4,0.2,0,0.0
+Misuse: Net misuse,4,0.2,0,0.0
 Social: Extortion,4,0.2,17,6.7
-Social: Other,3,0.1,0,0.0
-Social: Influence,3,0.1,0,0.0
-Malware: Spam,3,0.1,0,0.0
 Hacking: Other,3,0.1,0,0.0
+Malware: Spam,3,0.1,0,0.0
 Physical: Surveillance,3,0.1,0,0.0
+Social: Influence,3,0.1,0,0.0
+Social: Other,3,0.1,0,0.0
+Hacking: DoS,2,0.1,0,0.0
+Malware: Capture app data,2,0.1,0,0.0
+Misuse: Illicit content,2,0.1,0,0.0
 Physical: Skimmer,2,0.1,0,0.0
 Physical: Tampering,2,0.1,0,0.0
-Malware: Capture app data,2,0.1,0,0.0
 Physical: Unknown,2,0.1,0,0.0
-Misuse: Illicit content,2,0.1,0,0.0
-Hacking: DoS,2,0.1,0,0.0
-Environmental: Unknown,1,0.0,0,0.0
-Misuse: Unapproved software,1,0.0,0,0.0
-Malware: Disable controls,1,0.0,0,0.0
-Error: Maintenance error,1,0.0,0,0.0
-Hacking: Forced browsing,1,0.0,0,0.0
-Malware: Downloader,1,0.0,0,0.0
-Malware: Cryptocurrency mining,1,0.0,0,0.0
-Malware: Click fraud and cryptocurrency mining,1,0.0,0,0.0
-Error: Data entry error,1,0.0,0,0.0
-Environmental: Hurricane,1,0.0,0,0.0
 Environmental: Fire,1,0.0,0,0.0
-Physical: Other,1,0.0,0,0.0
+Environmental: Hurricane,1,0.0,0,0.0
+Environmental: Unknown,1,0.0,0,0.0
+Error: Data entry error,1,0.0,0,0.0
+Error: Maintenance error,1,0.0,0,0.0
+Error: Physical accidents,1,0.0,0,0.0
 Hacking: Buffer overflow,1,0.0,0,0.0
+Hacking: Forced browsing,1,0.0,0,0.0
+Malware: Click fraud and cryptocurrency mining,1,0.0,0,0.0
+Malware: Cryptocurrency mining,1,0.0,0,0.0
+Malware: Disable controls,1,0.0,0,0.0
+Malware: Downloader,1,0.0,0,0.0
 Malware: Password dumper,1,0.0,0,0.0
 Malware: RAT,1,0.0,0,0.0
 Malware: Trojan,1,0.0,0,0.0
-Error: Physical accidents,1,0.0,0,0.0
+Misuse: Unapproved software,1,0.0,0,0.0
+Physical: Other,1,0.0,0,0.0

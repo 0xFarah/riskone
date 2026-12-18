@@ -87,6 +87,12 @@ def count_per_incident(rows, getter):
     return c
 
 
+def ranked(counter, n=None):
+    # Biggest first. Ties are sorted by name so every run gives the same files.
+    items = sorted(counter.items(), key=lambda kv: (-kv[1], kv[0]))
+    return items[:n] if n else items
+
+
 def pct(count, total):
     return round(100.0 * count / total, 1) if total else 0.0
 
@@ -121,7 +127,7 @@ def make_tables(hc, other, recent):
     v_hc = count_per_incident(hc, varieties)
     v_re = count_per_incident(recent, varieties)
     rows = []
-    for name, count in v_hc.most_common():
+    for name, count in ranked(v_hc):
         rows.append([name, count, pct(count, n_hc), v_re[name], pct(v_re[name], n_recent)])
     write_csv("action_varieties.csv",
               ["variety", "hc_count", "hc_share_pct", "recent_count", "recent_share_pct"], rows)
@@ -130,7 +136,7 @@ def make_tables(hc, other, recent):
     for fname, getter, label in [("assets.csv", assets, "asset"),
                                  ("data_types.csv", data_types, "data_type")]:
         c = count_per_incident(hc, getter)
-        rows = [[name, count, pct(count, n_hc)] for name, count in c.most_common()]
+        rows = [[name, count, pct(count, n_hc)] for name, count in ranked(c)]
         write_csv(fname, [label, "hc_count", "hc_share_pct"], rows)
 
 
@@ -212,7 +218,7 @@ def chart_varieties(hc, recent):
     v_hc = count_per_incident(hc, varieties)
     v_re = count_per_incident(recent, varieties)
     # "Unknown" and "Other" rows stay in the CSV but say nothing in a chart
-    top = [name for name, _ in v_hc.most_common()
+    top = [name for name, _ in ranked(v_hc)
            if not name.endswith(": Unknown") and not name.endswith(": Other")][:12]
     fig, ax = plt.subplots(figsize=(9, 6))
     grouped_barh(ax, [short(n) for n in top],
@@ -232,7 +238,7 @@ def chart_assets_and_data(hc):
     fig, axes = plt.subplots(1, 2, figsize=(11, 5))
     for ax, getter, title in [(axes[0], assets, "Most affected asset types"),
                               (axes[1], data_types, "Most affected data types")]:
-        top = count_per_incident(hc, getter).most_common(8)
+        top = ranked(count_per_incident(hc, getter), 8)
         ax.barh([short(n, 28) for n, _ in top], [pct(c, len(hc)) for _, c in top], color="#2b6a99")
         ax.invert_yaxis()
         ax.set_title(title)
@@ -245,7 +251,7 @@ def chart_assets_and_data(hc):
 
 def show_top(title, counter, total, n=10):
     print(title)
-    for name, count in counter.most_common(n):
+    for name, count in ranked(counter, n):
         print("  %-42s %5d  %5.1f%%" % (name, count, pct(count, total)))
 
 

@@ -18,36 +18,36 @@ S - File,25,1.2
 M - Unknown,22,1.0
 P - Customer,15,0.7
 U - Mobile phone,13,0.6
-M - Tapes,12,0.6
 M - Disk media,12,0.6
+M - Tapes,12,0.6
 P - Other,11,0.5
 Other,7,0.3
 P - Human resources,7,0.3
 U - Media,6,0.3
 S - Backup,4,0.2
 S - Other,4,0.2
-T - ATM,3,0.1
 N - Camera,3,0.1
+T - ATM,3,0.1
 M - Other,2,0.1
+N - Telephone,2,0.1
+P - Finance,2,0.1
+P - Partner,2,0.1
+P - System admin,2,0.1
 S - Mainframe,2,0.1
 S - Print,2,0.1
 U - POS terminal,2,0.1
-N - Telephone,2,0.1
-P - Partner,2,0.1
-P - System admin,2,0.1
-P - Finance,2,0.1
-U - Peripheral,1,0.0
-S - POS controller,1,0.0
-U - Telephone,1,0.0
+M - Fax,1,0.0
+N - Firewall,1,0.0
+N - LAN,1,0.0
+N - Router or switch,1,0.0
+N - Unknown,1,0.0
 N - VoIP adapter,1,0.0
 S - Authentication,1,0.0
 S - Code repository,1,0.0
-S - Remote access,1,0.0
-M - Fax,1,0.0
-N - LAN,1,0.0
-T - PED pad,1,0.0
 S - Directory,1,0.0
-N - Unknown,1,0.0
-N - Router or switch,1,0.0
+S - POS controller,1,0.0
+S - Remote access,1,0.0
+T - PED pad,1,0.0
+U - Peripheral,1,0.0
 U - Tablet,1,0.0
-N - Firewall,1,0.0
+U - Telephone,1,0.0
