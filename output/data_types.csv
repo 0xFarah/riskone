@@ -1,0 +1,12 @@
+data_type,hc_count,hc_share_pct
+Medical,1668,77.0
+Personal,553,25.5
+Payment,86,4.0
+Unknown,54,2.5
+Credentials,35,1.6
+Bank,33,1.5
+Internal,24,1.1
+Other,12,0.6
+Secrets,5,0.2
+System,1,0.0
+Classified,1,0.0
