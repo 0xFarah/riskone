@@ -1,3 +1,5 @@
+<img alt="Farah: securing systems, building AI agents" src="https://raw.githubusercontent.com/0xFarah/0xFarah/main/assets/repo-shared.png" width="100%">
+
 # RiskOne
 
 RiskOne is a small Python tool that builds a cyber risk register for a hospital from real incident data. I made it as a learning project while I look for a GRC role in Saudi Arabia, with a focus on healthcare.
