@@ -71,6 +71,7 @@ IMPACT_RULES = {
 SCENARIOS = [
     {
         "variety": "Physical: Theft",
+        "name": "Theft of devices and paper records",
         "description": "Laptops, desktops or paper records holding patient data are stolen from a ward, office or car, exposing medical records and forcing a breach notification.",
         "impact_rule": "several_records",
         "ecc": "2-14 Physical Security",
@@ -82,6 +83,7 @@ SCENARIOS = [
     },
     {
         "variety": "Misuse: Privilege abuse",
+        "name": "Staff abusing their access to patient records",
         "description": "A doctor, nurse or admin staff member uses their legitimate access to look up or copy patient records without a work reason, breaching patient confidentiality.",
         "impact_rule": "several_records",
         "ecc": "2-2 Identity and Access Management",
@@ -93,6 +95,7 @@ SCENARIOS = [
     },
     {
         "variety": "Error: Loss",
+        "name": "Loss of devices, media and files",
         "description": "Staff lose a laptop, USB drive or paper file that holds patient data, so records can end up with someone unauthorized.",
         "impact_rule": "several_records",
         "ecc": "2-6 Mobile Devices Security",
@@ -104,6 +107,7 @@ SCENARIOS = [
     },
     {
         "variety": "Error: Disposal error",
+        "name": "Careless disposal of old records and devices",
         "description": "Old computers, drives or paper records with patient data are thrown away or sold without being wiped or shredded, exposing records to whoever collects them.",
         "impact_rule": "several_records",
         "ecc": "2-7 Data and Information Protection",
@@ -115,6 +119,7 @@ SCENARIOS = [
     },
     {
         "variety": "Error: Misdelivery",
+        "name": "Patient data sent to the wrong person",
         "description": "A report, letter or email with patient details is sent to the wrong person, exposing one or a few patients' data.",
         "impact_rule": "few_records",
         "ecc": "2-7 Data and Information Protection",
@@ -126,6 +131,7 @@ SCENARIOS = [
     },
     {
         "variety": "Malware: Ransomware",
+        "name": "Ransomware",
         "description": "Ransomware encrypts hospital servers and workstations, stopping the patient record system and other clinical systems, delaying care and exposing data.",
         "impact_rule": "patient_safety",
         "ecc": "2-9 Backup and Recovery Management",
@@ -137,6 +143,7 @@ SCENARIOS = [
     },
     {
         "variety": "Misuse: Possession abuse",
+        "name": "Staff taking patient data home or to personal accounts",
         "description": "Staff copy or take patient records home or to personal devices and accounts, where the hospital has no control over them.",
         "impact_rule": "few_records",
         "ecc": "1-9 Cybersecurity in Human Resources",
@@ -148,6 +155,7 @@ SCENARIOS = [
     },
     {
         "variety": "Social: Phishing",
+        "name": "Phishing emails",
         "description": "A staff member clicks a phishing email and gives away a password or installs malware, giving an attacker a way into hospital systems and patient records.",
         "impact_rule": "several_records",
         "ecc": "2-4 Email Protection",
@@ -159,6 +167,7 @@ SCENARIOS = [
     },
     {
         "variety": "Misuse: Data mishandling",
+        "name": "Staff storing or sharing patient data in the wrong place",
         "description": "Staff store or share patient data in the wrong place, such as personal chat apps, shared folders without access control or unmarked files.",
         "impact_rule": "few_records",
         "ecc": "1-10 Cybersecurity Awareness and Training Program",
@@ -170,6 +179,7 @@ SCENARIOS = [
     },
     {
         "variety": "Hacking: Use of stolen creds",
+        "name": "Attacker using stolen staff passwords",
         "description": "An attacker logs in with stolen or guessed staff credentials and reaches the patient record system, with the chance of copying a large number of records.",
         "impact_rule": "bulk_records",
         "ecc": "2-2 Identity and Access Management",
@@ -235,6 +245,7 @@ def build_register():
         score = likelihood * impact
         risks.append({
             "scenario": s["variety"],
+            "name": s["name"],
             "description": s["description"],
             "share": share,
             "recent_share": recent,
